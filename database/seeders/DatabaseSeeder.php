@@ -246,5 +246,7 @@ Staff: front-desk appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
